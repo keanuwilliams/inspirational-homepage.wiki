@@ -9,7 +9,7 @@ Below are common use cases of the application. If there are any discrepancies, p
    - [Complete Goal](#complete-goal)
    - [Remove Goal](#remove-goal)
 - [User Preferences](#user-preferences)
-   - [Change Unit Preferences](#change-unit-preferences)
+   - [Update Unit Preferences](#update-unit-preferences)
    - [Change Background](#change-background)
 
 ## Goals
