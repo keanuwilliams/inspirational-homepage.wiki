@@ -9,8 +9,7 @@ Below are common use cases of the application. If there are any discrepancies, p
    - [Complete Goal](#complete-goal)
    - [Remove Goal](#remove-goal)
 - [User Preferences](#user-preferences)
-   - [Change Temperature Units](#change-temperature-units)
-   - [Change Time Preference](#change-time-preference)
+   - [Change Unit Preferences](#change-unit-preferences)
    - [Change Background](#change-background)
 
 ## Goals
@@ -58,6 +57,20 @@ Removing a todo item.
 [[/images/how-to/how-to_remove-goal_002.png]]
 
 ## User Preferences
-### Change Temperature Units
-### Change Time Preference
+### Update Unit Preferences
+Changing your preference of temperature units (Fahrenheit or Celsius) or your preference for time (12 hour or 24 hour).
+
+**Step 1: Click on the Settings icon at the top right of the application.**
+[[/images/how-to/how-to_edit-preferences_001.png]]
+
+**Step 2: Press on the desired preference you want to change.**
+[[/images/how-to/how-to_edit-preferences_002.png]]
+
 ### Change Background
+Change the background image based on the 10 images that are fetched from the API.
+
+**Step 1: Click on the Settings icon at the top right of the application.**
+[[/images/how-to/how-to_change-background_001.png]]
+
+**Step 2: Press on the plus or minus to go through the fetched images.**
+[[/images/how-to/how-to_change-background_002.png]]
