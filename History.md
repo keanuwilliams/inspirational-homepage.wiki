@@ -50,5 +50,6 @@
 [[/images/history/version-1.1.0/version-1.1.0_003.png]]
 
 ## Version 1.1.1
+**September 03, 2021**
 [[/images/history/version-1.1.1/version-1.1.1_001.png]]
 [[/images/history/version-1.1.1/version-1.1.1_002.png]]
