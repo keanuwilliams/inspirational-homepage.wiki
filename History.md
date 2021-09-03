@@ -9,7 +9,7 @@
    - [Settings](#settings)
    - [Background](#background)
 - [v1.1.0](#version-110)
-- [v1.1.1](#version-111)
+   - [v1.1.1 Patch](#version-111-patch)
 
 
 ## Version 1.0.0
@@ -45,11 +45,27 @@
 
 ## Version 1.1.0
 **September 01, 2021**
+
+**What was included in this update:**
+- View the date above the time
+- Edit goals you may have made a mistake on (don't worry we all make mistakes)
+- Data is now saved locally, so that when you refresh the page...your information is still there!
+- Minor updates to styling
+
+**Bug Fixes:**
+- Fixed issue where background API displays images not ideal for device size
+
 [[/images/history/version-1.1.0/version-1.1.0_001.png]]
 [[/images/history/version-1.1.0/version-1.1.0_002.png]]
 [[/images/history/version-1.1.0/version-1.1.0_003.png]]
 
-## Version 1.1.1
+## Version 1.1.1 Patch
 **September 03, 2021**
+
+**What's included in this patch:**
+- Fixed bug when goal name is long, goal is displayed with a scroll bar instead of adjusting goal height
+- Fixed bug where weather icon was not displaying on mobile
+- Fixed bug where application would not load if there is no internet connection
+
 [[/images/history/version-1.1.1/version-1.1.1_001.png]]
 [[/images/history/version-1.1.1/version-1.1.1_002.png]]
