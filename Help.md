@@ -64,6 +64,8 @@ Changing your preference of temperature units (Fahrenheit or Celsius) or your pr
 [[/images/how-to/how-to_edit-preferences_001.png]]
 
 **Step 2: Press on the desired preference you want to change.**
+1. Temperature Unit Preferences
+2. Time Preferences
 [[/images/how-to/how-to_edit-preferences_002.png]]
 
 ### Change Background
