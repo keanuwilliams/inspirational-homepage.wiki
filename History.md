@@ -10,9 +10,11 @@
    - [Background](#background)
 - [v1.1.0](#version-110)
    - [v1.1.1 Patch](#version-111-patch)
+- [v.1.2.0](#version-120)
 
+---
 
-## Version 1.0.0
+## Version 1.0.0 Release
 ### Mockups
 **August 02, 2021**
 [[/images/history/version-1.0.0/mockups_20210802/mockup_01_20210802.png]]
@@ -43,7 +45,9 @@
 [[/images/history/version-1.0.0/background_20210823/background_01_20210823.png]]
 [[/images/history/version-1.0.0/background_20210823/background_02_20210823.png]]
 
-## Version 1.1.0
+---
+
+## Version 1.1.0 Update
 **September 01, 2021**
 
 **What was included in this update:**
@@ -59,6 +63,8 @@
 [[/images/history/version-1.1.0/version-1.1.0_002.png]]
 [[/images/history/version-1.1.0/version-1.1.0_003.png]]
 
+---
+
 ## Version 1.1.1 Patch
 **September 03, 2021**
 
@@ -69,3 +75,22 @@
 
 [[/images/history/version-1.1.1/version-1.1.1_001.png]]
 [[/images/history/version-1.1.1/version-1.1.1_002.png]]
+
+---
+
+## Version 1.2.0 Update
+**September 08, 2021**
+
+**What's included in this update:**
+- Change Submit to Save button when editing a goal
+- Remove All and Complete All buttons for goals
+- New Loading Animation
+- Option to display seconds for time in settings
+
+**Bug Fixes:**
+- 12:00PM to 12:59PM showing up as AM
+
+[[/images/history/version-1.2.0/version-1.2.0_001.png]]
+[[/images/history/version-1.2.0/version-1.2.0_002.png]]
+[[/images/history/version-1.2.0/version-1.2.0_003.png]]
+[[/images/history/version-1.2.0/version-1.2.0_004.png]]
