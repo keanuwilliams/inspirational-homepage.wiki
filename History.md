@@ -1,16 +1,16 @@
 # History
 
 ## Table of Contents
-- [v1.0.0](#version-100)
+- [v1.0.0 Release](#version-100-release)
    - [Mockups](#mockups)
    - [Goals](#goals)
    - [Quotes](#quotes)
    - [Weather](#weather)
    - [Settings](#settings)
    - [Background](#background)
-- [v1.1.0](#version-110)
+- [v1.1.0 Update](#version-110-update)
    - [v1.1.1 Patch](#version-111-patch)
-- [v.1.2.0](#version-120)
+- [v.1.2.0 Update](#version-120-update)
 
 ---
 
