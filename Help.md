@@ -10,6 +10,8 @@ Below are common use cases of the application. If there are any discrepancies, p
    - [Edit Goal](#edit-goal)
    - [Complete Goal](#complete-goal)
    - [Remove Goal](#remove-goal)
+   - [Complete All Goals](#complete-all-goals)
+   - [Remove All Goals](#remove-all-goals)
 - [User Preferences](#user-preferences)
    - [Update Unit Preferences](#update-unit-preferences)
    - [Change Background](#change-background)
