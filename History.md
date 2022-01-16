@@ -94,3 +94,15 @@
 [[/images/history/version-1.2.0/version-1.2.0_002.png]]
 [[/images/history/version-1.2.0/version-1.2.0_003.png]]
 [[/images/history/version-1.2.0/version-1.2.0_004.png]]
+
+---
+
+## Version 1.3.0 Update
+**November 02, 2021**
+
+**What's included in this update:**
+- Updated styling of Weather, Goal Form, Settings, and Quote
+- Updated the amount of time for date and time to be updated
+
+[[/images/history/version-1.3.0/version-1.3.0_001.png]]
+[[/images/history/version-1.3.0/version-1.3.0_002.png]]
