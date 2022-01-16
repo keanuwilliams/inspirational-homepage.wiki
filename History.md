@@ -11,6 +11,7 @@
 - [v1.1.0 Update](#version-110-update)
    - [v1.1.1 Patch](#version-111-patch)
 - [v.1.2.0 Update](#version-120-update)
+- [v.1.3.0 Update](#version-130-update)
 
 ---
 
