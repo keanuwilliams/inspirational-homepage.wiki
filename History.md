@@ -1,5 +1,3 @@
-# History
-
 ## Table of Contents
 - [v1.0.0 Release](#version-100-release)
 - [v1.1.0 Update](#version-110-update)
