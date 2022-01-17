@@ -10,8 +10,9 @@
    - [Background](#background)
 - [v1.1.0 Update](#version-110-update)
    - [v1.1.1 Patch](#version-111-patch)
-- [v.1.2.0 Update](#version-120-update)
-- [v.1.3.0 Update](#version-130-update)
+- [v1.2.0 Update](#version-120-update)
+- [v1.3.0 Update](#version-130-update)
+- [v1.4.0 Update](#version-140-update)
 
 ---
 
@@ -107,3 +108,22 @@
 
 [[/images/history/version-1.3.0/version-1.3.0_001.png]]
 [[/images/history/version-1.3.0/version-1.3.0_002.png]]
+
+---
+
+## Version 1.4.0 Update
+**January 17, 2022**
+
+**What's included in this HUGE update:**
+- Good Morning! A kind greeting has been added to make you feel more at home
+- More personalization? You are able to add your name to the Homepage
+- You can now hide/show the "all" buttons for goals
+- You can now see the background you are changing to with the all new buttons on the Homepage
+- Weather displays the description with the icon and temperature
+- Updates to the user interface
+
+**Bugs that were squashed:**
+- Filler text while loading weather was not centered on mobile
+
+[[/images/history/version-1.4.0/version-1.4.0_001.png]]
+[[/images/history/version-1.4.0/version-1.4.0_002.png]]
