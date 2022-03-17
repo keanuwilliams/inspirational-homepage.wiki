@@ -1,7 +1,6 @@
 # Help
 
 Below are common use cases of the application. If there are any discrepancies, please email me at keanucwilliams@icloud.com.
-
 ---
 
 ## Table of Contents
