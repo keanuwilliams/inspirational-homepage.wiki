@@ -13,6 +13,8 @@
 - [v1.2.0 Update](#version-120-update)
 - [v1.3.0 Update](#version-130-update)
 - [v1.4.0 Update](#version-140-update)
+- [v1.5.0 Update](#version-150-update)
+- [v1.6.0 Update](#version-160-update)
 
 ---
 
@@ -127,3 +129,34 @@
 
 [[/images/history/version-1.4.0/version-1.4.0_001.png]]
 [[/images/history/version-1.4.0/version-1.4.0_002.png]]
+
+---
+
+## Version 1.5.0 Update
+**February 07, 2022**
+
+**What's included in this update:**
+- Added a button to change quote
+- Added a toggle to turn off background
+- Updates to Setting UI
+
+**Bug fixes:**
+- Name length cannot be greater than 10 characters long
+- Greeting now changes without having to refresh page
+- Styling issues with Goals
+- Error checking when fetching data from storage
+
+[[/images/history/version-1.5.0/version-1.5.0_001.png]]
+[[/images/history/version-1.5.0/version-1.5.0_002.png]]
+
+---
+
+## Version 1.6.0 Update
+**March 16, 2022**
+
+**What's included in this update:**
+- Removed goal functionality
+- Massive UI changes
+
+[[/images/history/version-1.6.0/version-1.6.0_001.png]]
+[[/images/history/version-1.6.0/version-1.6.0_002.png]]
