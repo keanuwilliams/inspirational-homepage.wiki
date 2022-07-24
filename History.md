@@ -7,6 +7,7 @@
 - [v1.4.0 Update](#version-140-update)
 - [v1.5.0 Update](#version-150-update)
 - [v1.6.0 Update](#version-160-update)
+- [v1.7.0 Update](#version-170-update)
 
 ---
 
@@ -152,3 +153,17 @@
 
 [[/images/history/version-1.6.0/version-1.6.0_001.png]]
 [[/images/history/version-1.6.0/version-1.6.0_002.png]]
+
+---
+
+## Version 1.7.0 Update
+**July 23, 2022**
+
+**What's included in this update:**
+- The background creds are now displayed on the homepage
+- Added a link to the background being displayed
+- Add a PayPal donation link (if you want to help support)
+- Fixed a bug where "Loading Weather..." would continue to appear if the user did not share location
+
+[[/images/history/version-1.7.0/version-1.7.0_001.png]]
+[[/images/history/version-1.7.0/version-1.7.0_002.png]]
