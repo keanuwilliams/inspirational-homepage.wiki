@@ -5,6 +5,7 @@ Below are common use cases of the application. If there are any discrepancies, p
 ## Table of Contents
 - [Update Unit Preferences](#update-unit-preferences)
 - [Change Background](#change-background)
+- [Download Background](#download-background)
 - [Update Name](#update-name)
 
 ---
@@ -16,9 +17,10 @@ Changing your preference of temperature units (Fahrenheit or Celsius) or your pr
 [[/images/how-to/how-to_edit-preferences_001.png]]
 
 **Step 2: Press on the desired preference you want to change.**
-1. Temperature Unit Preferences - Display temperature in Fahrenheit or Celsius
-2. Time Preferences - Display time in 12 hour or 24 hour time
-3. Seconds Preferences - Add seconds to time display
+1. Display Background Preferences - Display Unsplash background or Black background
+2. Temperature Unit Preferences - Display temperature in Fahrenheit or Celsius
+3. Time Preferences - Display time in 12 hour or 24 hour time
+4. Seconds Preferences - Add seconds to time display
 [[/images/how-to/how-to_edit-preferences_002.png]]
 
 ---
@@ -28,7 +30,18 @@ Change the background image based on the 25 images that are fetched from the API
 Note: new backgrounds are added everyday.
 
 **Step 1: Press on the left or right arrow on the Homepage to go through the different backgrounds for the day.**
-[[/images/how-to/how-to_change-background_001.png]]
+[[/images/how-to/how-to_change_background_001.png]]
+
+---
+
+## Download Background
+Download the currently displayed background.
+
+**Step 1: Press the "Photo" link displayed next to the background credentials.**
+[[/images/how-to/how-to_download_background_001.png]]
+
+**Step 2: A new tab should appear with the background image displayed. Right click the image and save the image.**
+[[/images/how-to/how-to_download_background_002.png]]
 
 ---
 
